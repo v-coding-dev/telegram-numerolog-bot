@@ -29,7 +29,7 @@
 - **История расчётов и умный выбор** — все расшифровки сохраняются как `👤 Имя — DD.MM.YYYY` в «Мои расшифровки» с пагинацией; умный выбор профиля для AI-разбора, PDF-отчёта и прогноза
 - **Многостраничные двуязычные PDF-отчёты (RU/EN)** — персональное имя, графика Матрицы, разбор арканов и блок нумерологии имени
 - **AI-разбор с чистым HTML-форматированием** — объединяет Матрицу Судьбы и нумерологию имени; совместимость партнёров по двум датам; прогнозы на день / месяц / год
-- **Freemium и PRO-подписки** — Telegram Stars (`XTR`) + CryptoBot (`USDT`) с тарифами 7 дней / 30 дней / Навсегда, 1 бесплатный пробный AI-разбор, реферальный бонус `+3 дня PRO` за приглашённого друга и админ-управление подписками
+- **Freemium и PRO-подписки** - Telegram Stars (`XTR`) + CryptoBot (`USDT`), тарифы PRO настраиваются, 1 бесплатный пробный AI-разбор, реферальный бонус `+3 дня PRO` за приглашённого друга и админ-управление подписками
 - **Жирное HTML-оформление меню** на русском и английском, чистая inline-навигация и SQLite-хранилище
 
 ### Заказать такого же бота или купить готовое решение
@@ -56,7 +56,7 @@ Java Telegram numerology bot (**v2.2**): a full reading by **name and birth date
 - **Saved readings & smart selection** — every profile is stored as `👤 Name — DD.MM.YYYY` in “My Readings” with pagination; smart profile picker for AI reading, PDF report, and forecast
 - **Multi-page bilingual PDF reports (RU/EN)** — personal name, Matrix graphic, arcana interpretations, and name-numerology section
 - **AI reading with clean HTML formatting** — combines Matrix of Destiny and name numerology; two-date partner compatibility; day / month / year forecasts
-- **Freemium & PRO subscriptions** — Telegram Stars (`XTR`) + CryptoBot (`USDT`) with 7-day / 30-day / Lifetime plans, 1 free trial AI reading, `+3 days PRO` referral bonus, and admin subscription controls
+- **Freemium & PRO subscriptions** - Telegram Stars (`XTR`) + CryptoBot (`USDT`), PRO plans can be configured, 1 free trial AI reading, `+3 days PRO` referral bonus, and admin subscription controls
 - **Bold HTML menus** in Russian and English, clean inline navigation, and SQLite persistence
 
 ### Order a Similar Bot or Buy Turnkey
